@@ -74,7 +74,6 @@ const dataJadwal = {
         "Balon",
       ],
     },
-
     {
       nama: "BW",
       frekuensi: 2,
@@ -98,6 +97,12 @@ const dataJadwal = {
         "Kara Rose Brand",
         "Kedelai",
       ],
+    },
+    {
+      nama: "Wilkita Citra Mandiri",
+      frekuensi: 2,
+      mulai: "2026/11/23",
+      barang: ["Top Ice", "Teh Sisri", "Yupi", "Baygon"],
     },
     {
       nama: "Kayu Putih",
