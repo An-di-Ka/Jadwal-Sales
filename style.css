@@ -198,6 +198,7 @@ body {
 
   &:has(.today) {
     border: 2px solid var(--today-grad-1);
+    background: linear-gradient(135deg, #10b98120 0%, #05966920 100%);
   }
 
   .day-header {
