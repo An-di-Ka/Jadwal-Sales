@@ -147,6 +147,18 @@ const dataJadwal = {
         "Casablanca",
       ],
     },
+    {
+      nama: "Teja",
+      frekuensi: 2,
+      mulai: "2026/12/07",
+      barang: ["Obat-obatan"],
+    },
+    {
+      nama: "Borwita Citra Prima",
+      frekuensil: 2,
+      mulai: "2026/12/07",
+      barang: ["Dettol", "Vanish"],
+    },
   ],
   Selasa: [
     {
@@ -244,6 +256,42 @@ const dataJadwal = {
       barang: ["Chacha Renteng", "Top Delfi", "Kuwaci 500"],
     },
     {
+      nama: "OT Makanan",
+      frekuensi: 2,
+      mulai: "2026/12/08",
+      barang: [
+        "Wafer Tango",
+        "YouC-1000",
+        "Orange Water",
+        "Lemon Water",
+        "Kratindaeng",
+        "Sikat Gigi Formula",
+      ],
+    },
+    {
+      nama: "OT Minuman",
+      frekuensi: 2,
+      mulai: "2026/12/08",
+      barang: ["Susu Tango", "Kiranti"],
+    },
+    {
+      nama: "Antaka",
+      frekuensi: 2,
+      mulai: "2026/12/08",
+      barang: [
+        "Antaka",
+        "Bumbu Desaku",
+        "Mikimoto",
+        "Makaroni Sedani",
+        "Makaroni Marisol",
+        "Coklat Galetto",
+        "Coklat Collata",
+        "Maizena Karung",
+        "Sun Kara",
+        "Mc Lewis",
+      ],
+    },
+    {
       nama: "Kenduri",
       frekuensi: 2,
       mulai: "2026/08/11",
@@ -312,23 +360,6 @@ const dataJadwal = {
       barang: [],
     },
     {
-      nama: "Antaka",
-      frekuensi: 2,
-      mulai: "2026/08/19",
-      barang: [
-        "Antaka",
-        "Bumbu Desaku",
-        "Mikimoto",
-        "Makaroni Sedani",
-        "Makaroni Marisol",
-        "Coklat Galetto",
-        "Coklat Collata",
-        "Maizena Karung",
-        "Sun Kara",
-        "Mc Lewis",
-      ],
-    },
-    {
       nama: "Grandia",
       frekuensi: 2,
       mulai: "2026/08/19",
@@ -347,7 +378,6 @@ const dataJadwal = {
         "Staples",
       ],
     },
-
     {
       nama: "Jajan Tejo",
       frekuensi: 2,
@@ -474,7 +504,6 @@ const dataJadwal = {
         "Tolak Angin (PENTING)",
       ],
     },
-
     {
       nama: "Fajar Lestari",
       frekuensi: 2,
@@ -489,7 +518,6 @@ const dataJadwal = {
         "Roti Seperti Jordan (Lupa)",
       ],
     },
-
     {
       nama: "Downy",
       frekuensi: 2,
@@ -527,7 +555,6 @@ const dataJadwal = {
         "Alang Sari",
       ],
     },
-
     {
       nama: "ABC",
       frekuensi: 2,
@@ -538,9 +565,7 @@ const dataJadwal = {
         "Sarden ABC",
         "Bihun Yaya",
         "Susu Jahe 41",
-        "Dettol",
         "Batu ABC",
-        "Vanish",
       ],
     },
   ],
@@ -558,12 +583,6 @@ const dataJadwal = {
         "Beng-Beng Drink",
       ],
     },
-    {
-      nama: "Roti Jordan",
-      frekuensi: 2,
-      mulai: "2026/11/07",
-      barang: [],
-    },
   ],
   Minggu: [
     {
@@ -577,10 +596,12 @@ const dataJadwal = {
 
 const logoMap = {
   Kosong: "😁",
+  Teja: "💊",
+  "OT Minuman": "👨🏼‍🦳",
+  "OT Makanan": "🧔🏼‍♂️",
   Garuda: "🦅",
   "Teh Merak Jago": "🐔",
   Antaka: "🧄",
-  "Roti Jordan": "🥖",
   Downy: "👩🏻",
   "Mayora Teh Pucuk": "🐛",
   "Fajar Lestari": "🧱",
