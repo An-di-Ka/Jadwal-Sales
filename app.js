@@ -1,5 +1,6 @@
 const dataJadwal = {
   Senin: [
+    // Wings Food
     {
       nama: "Wings Food",
       frekuensi: 1,
@@ -49,6 +50,7 @@ const dataJadwal = {
         "Jas Jus",
       ],
     },
+    // Gemilang
     {
       nama: "Gemilang",
       frekuensi: 1,
@@ -74,6 +76,7 @@ const dataJadwal = {
         "Balon",
       ],
     },
+    // BW
     {
       nama: "BW",
       frekuensi: 2,
@@ -98,18 +101,21 @@ const dataJadwal = {
         "Kedelai",
       ],
     },
+    // Wilkita Citra Mandiri
     {
       nama: "Wilkita Citra Mandiri",
       frekuensi: 2,
       mulai: "2026/11/23",
       barang: ["Top Ice", "Teh Sisri", "Yupi", "Baygon"],
     },
+    // Kayu Putih
     {
       nama: "Kayu Putih",
       frekuensi: 2,
       mulai: "2026/08/10",
       barang: ["Kayu Putih", "KoolFever", "GPU", "Balseng Lang", "Geliga"],
     },
+    // Kispray
     {
       nama: "Kispray",
       frekuensi: 2,
@@ -122,6 +128,7 @@ const dataJadwal = {
         "Adem Sari Saset",
       ],
     },
+    // Paseo
     {
       nama: "Paseo",
       frekuensi: 2,
@@ -134,6 +141,7 @@ const dataJadwal = {
         "Tisu Basah Paseo",
       ],
     },
+    // Sumber Makmur (Mamy Poko)
     {
       nama: "Sumber Makmur (Mamy Poko)",
       frekuensi: 4,
@@ -147,12 +155,14 @@ const dataJadwal = {
         "Casablanca",
       ],
     },
+    // Teja
     {
       nama: "Teja",
       frekuensi: 2,
       mulai: "2026/12/07",
       barang: ["Obat-obatan"],
     },
+    // Borwita Citra Prima
     {
       nama: "Borwita Citra Prima",
       frekuensil: 2,
@@ -161,6 +171,7 @@ const dataJadwal = {
     },
   ],
   Selasa: [
+    // Unilever
     {
       nama: "Unilever",
       frekuensi: 1,
@@ -189,6 +200,7 @@ const dataJadwal = {
         "Rexona",
       ],
     },
+    // Mayora Roma
     {
       nama: "Mayora Roma",
       frekuensi: 2,
@@ -202,6 +214,7 @@ const dataJadwal = {
         "Slai Olai",
       ],
     },
+    // Mayora Permen
     {
       nama: "Mayora Permen",
       frekuensi: 2,
@@ -217,6 +230,7 @@ const dataJadwal = {
         "Beng-Beng",
       ],
     },
+    // Hatari
     {
       nama: "Hatari",
       frekuensi: 2,
@@ -229,12 +243,14 @@ const dataJadwal = {
         "Cup Cake",
       ],
     },
+    // PAL Softex
     {
       nama: "PAL Softex",
       frekuensi: 2,
       mulai: "2026/08/18",
       barang: ["Pocari", "Softex"],
     },
+    // PAL Parfum
     {
       nama: "PAL Parfum",
       frekuensi: 2,
@@ -249,12 +265,14 @@ const dataJadwal = {
         "Glad 2 Glow",
       ],
     },
+    // PAL Jajan
     {
       nama: "PAL Jajan",
       frekuensi: 2,
       mulai: "2026/09/15",
       barang: ["Chacha Renteng", "Top Delfi", "Kuwaci 500"],
     },
+    // OT Makanan
     {
       nama: "OT Makanan",
       frekuensi: 2,
@@ -268,12 +286,14 @@ const dataJadwal = {
         "Sikat Gigi Formula",
       ],
     },
+    // OT Minuman
     {
       nama: "OT Minuman",
       frekuensi: 2,
       mulai: "2026/12/08",
       barang: ["Susu Tango", "Kiranti"],
     },
+    // Antaka
     {
       nama: "Antaka",
       frekuensi: 2,
@@ -288,15 +308,23 @@ const dataJadwal = {
         "Coklat Collata",
         "Maizena Karung",
         "Sun Kara",
-        "Mc Lewis",
       ],
     },
+    // MC Lewis
+    {
+      nama: "MC Lewis",
+      frekuensi: 2,
+      mulai: "2026/12/08",
+      barang: ["MC Lewis"],
+    },
+    // Kenduri
     {
       nama: "Kenduri",
       frekuensi: 2,
       mulai: "2026/08/11",
       barang: ["Kenduri", "Doromas", "Urai", "Burung Dara"],
     },
+    // Frisian Flag
     {
       nama: "Frisian Flag",
       frekuensi: 2,
@@ -309,6 +337,7 @@ const dataJadwal = {
         "Frisian Flag Poch Kecil",
       ],
     },
+    // Yakult
     {
       nama: "Yakult",
       frekuensi: 2,
@@ -320,6 +349,7 @@ const dataJadwal = {
         "Yakult Mangga",
       ],
     },
+    // Nabati Asli
     {
       nama: "Nabati Asli",
       frekuensi: 2,
@@ -328,6 +358,7 @@ const dataJadwal = {
     },
   ],
   Rabu: [
+    // Wings Care
     {
       nama: "Wings Care",
       frekuensi: 1,
@@ -353,12 +384,14 @@ const dataJadwal = {
         "Nuvo",
       ],
     },
+    // Teh Merak Jago
     {
       nama: "Teh Merak Jago",
       frekuensi: 2,
       mulai: "2026/08/19",
       barang: [],
     },
+    // Grandia
     {
       nama: "Grandia",
       frekuensi: 2,
@@ -378,12 +411,33 @@ const dataJadwal = {
         "Staples",
       ],
     },
+    // Distribusi Makmur Sejahtera
+    {
+      nama: "Distribusi Makmur Sejahtera",
+      frekuensi: 2,
+      mulai: "2026/12/09",
+      barang: [
+        "King Kong",
+        "Larutan Cap Kaki Tiga",
+        "Norigo",
+        "Cincau Cap Panda",
+      ],
+    },
+    // Tempo
+    {
+      nama: "Tempo",
+      frekuensi: 2,
+      mulai: "2026/12/09",
+      barang: ["My Baby", "DLL"],
+    },
+    // Jajan Tejo
     {
       nama: "Jajan Tejo",
       frekuensi: 2,
       mulai: "2026/08/05",
       barang: ["Kerupuk Cincin", "Roti Seven", "Kacang Telor", "Kacang Bawang"],
     },
+    // Dua Kelinci
     {
       nama: "Dua Kelinci",
       frekuensi: 2,
@@ -402,12 +456,14 @@ const dataJadwal = {
         "Sukro",
       ],
     },
+    // Garuda
     {
       nama: "Garuda",
       frekuensi: 2,
       mulai: "2026/10/21",
       barang: ["Chocolatos", "Gery Salut", "Garuda Rosta"],
     },
+    // Roti Surya
     {
       nama: "Roti Surya",
       frekuensi: 2,
@@ -418,6 +474,7 @@ const dataJadwal = {
         "Roti Surya Kelapa",
       ],
     },
+    // Fajar Laut (ROHIM)
     {
       nama: "Fajar Laut (ROHIM)",
       frekuensi: 2,
@@ -431,6 +488,7 @@ const dataJadwal = {
         "Maestro",
       ],
     },
+    // Fajar Laut (SUHERLAN)
     {
       nama: "Fajar Laut (SUHERLAN)",
       frekuensi: 2,
@@ -445,6 +503,7 @@ const dataJadwal = {
         "Sosis Sonice",
       ],
     },
+    // Fajar Laut (ADEN)
     {
       nama: "Fajar Laut (ADEN)",
       frekuensi: 2,
@@ -455,9 +514,13 @@ const dataJadwal = {
         "Fresco",
         "Good Day",
         "Permen Espresso",
-        "Coffe Candy",
+        "Permen Coffe Candy",
+        "Permen Relaxa",
+        "Bonteh",
+        "BonTea",
       ],
     },
+    // Fajar Laut (RIAN)
     {
       nama: "Fajar Laurt (RIAN)",
       frekuensi: 2,
@@ -466,6 +529,7 @@ const dataJadwal = {
     },
   ],
   Kamis: [
+    // Acong
     {
       nama: "Acong",
       frekuensi: 1,
@@ -504,6 +568,7 @@ const dataJadwal = {
         "Tolak Angin (PENTING)",
       ],
     },
+    // Fajar Lestari
     {
       nama: "Fajar Lestari",
       frekuensi: 2,
@@ -518,12 +583,14 @@ const dataJadwal = {
         "Roti Seperti Jordan (Lupa)",
       ],
     },
+    // Downy
     {
       nama: "Downy",
       frekuensi: 2,
       mulai: "2026/11/05",
       barang: ["Downy", "Pantene", "Head & Shoulders", "Rejoice", "Gillete"],
     },
+    // Mayora Teh Pucuk
     {
       nama: "Mayora Teh Pucuk",
       frekuensi: 2,
@@ -538,6 +605,7 @@ const dataJadwal = {
     },
   ],
   Jumat: [
+    // Indomarko
     {
       nama: "Indomarko",
       frekuensi: 1,
@@ -555,6 +623,7 @@ const dataJadwal = {
         "Alang Sari",
       ],
     },
+    // ABC
     {
       nama: "ABC",
       frekuensi: 2,
@@ -570,6 +639,7 @@ const dataJadwal = {
     },
   ],
   Sabtu: [
+    // Mayora Energen
     {
       nama: "Mayora Energen",
       frekuensi: 2,
@@ -585,6 +655,7 @@ const dataJadwal = {
     },
   ],
   Minggu: [
+    // Bersih-bersih
     {
       nama: "Bersih-bersih",
       frekuensi: 1,
@@ -597,11 +668,17 @@ const dataJadwal = {
 const logoMap = {
   Kosong: "😁",
   Teja: "💊",
+  Grandia: "✉️",
+  Tempo: "💊",
+  "Distribusi Makmur Sejahtera": "🪼",
+  "Fajar Laut (ADEN)": "☕",
+  "Fajar Laut (RIAN)": "🥛",
   "OT Minuman": "👨🏼‍🦳",
   "OT Makanan": "🧔🏼‍♂️",
   Garuda: "🦅",
   "Teh Merak Jago": "🐔",
   Antaka: "🧄",
+  "MC Lewis": "🧄",
   Downy: "👩🏻",
   "Mayora Teh Pucuk": "🐛",
   "Fajar Lestari": "🧱",
