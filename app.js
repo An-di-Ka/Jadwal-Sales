@@ -587,7 +587,7 @@ const dataJadwal = {
     {
       nama: "Downy",
       frekuensi: 2,
-      mulai: "2026/11/05",
+      mulai: "2026/12/10",
       barang: ["Downy", "Pantene", "Head & Shoulders", "Rejoice", "Gillete"],
     },
     // Mayora Teh Pucuk
